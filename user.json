@@ -1,0 +1,9 @@
+{
+  "nom": "Alice",
+  "age": 28,
+  "competences": [
+    "Python",
+    "SQL",
+    "Power BI"
+  ]
+}
